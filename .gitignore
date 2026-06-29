@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ChromaDB data
+data/chroma/
+
+# Run logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Private documents (not for public repo)
+*.pdf
+Nimbus_Bank_Triage_PRD.md
+Nimbus_Bank_Architecture_Diagram.png
+.claude/
